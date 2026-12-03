@@ -122,3 +122,4 @@ And a minimal reporting checklist that will save you from the most common review
 * [SLAM Evaluation & Benchmarking](../slam-and-state-estimation/slam-evaluation.md) - ATE/RPE computed correctly, `evo` workflow, and the pitfalls that invalidate results.
 * [BARN Challenge](../authors-projects/barn-challenge.md) - first-hand account of competing in the navigation benchmark mentioned above.
 * [Foundation Models & VLAs](../robot-learning/foundation-models-vla.md) - what pretraining on these datasets actually produces.
+* [BotsTest](https://botstest.com/) - A public index for finding robotics datasets and benchmarks by task and following links to their original publishers.
